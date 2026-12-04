@@ -1,0 +1,12 @@
+== EVIDENCIA alumno=E053 hora=2026-12-04T17:11:54Z origen=medidas-complementarias
+== EVIDENCIA contenedor=923c4c44e1e6 dbid=1518998245 arranque=2026-12-04T16:57:21 scn=5246291
+
+Session altered.
+
+C01|1|6.28|204.11|155.58
+C01|2|11.16|217.72|177.37
+C01|8|12.79|1097.77|613.12
+SNAP|V1_INI|7
+SNAP|V1_FIN|8
+SNAP|V2_INI|9
+SNAP|V2_FIN|10
