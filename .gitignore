@@ -6,3 +6,10 @@ backups/
 *.ctl
 *.dbf
 *.trc
+
+# Laboratorio 7
+scripts/t6/salidas/
+*.prf
+
+# Copias locales de parametros Oracle del Lab 4
+docs/bitacora/lab4/evidencia/config/*.ora
