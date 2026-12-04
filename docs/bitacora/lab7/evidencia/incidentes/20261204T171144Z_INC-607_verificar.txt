@@ -1,0 +1,7 @@
+== EVIDENCIA alumno=E053 hora=2026-12-04T17:11:44Z origen=t6/INC-607_verificar
+== EVIDENCIA contenedor=923c4c44e1e6 dbid=1518998245 arranque=2026-12-04T16:57:21 scn=5245992
+== INC-607 · verificar · alumno E053 · semilla 53
+OK    Incidente INC-607 roto para E053 (semilla 53) el 2026-12-04 17:11 · línea base FIXED de recorrido completo; cliente de prueba 6141
+FALLO No queda ninguna línea base FIXED activa para el historial
+FALLO El historial del cliente 6141 usa un índice por ID_CLIENTE
+FALLO Lecturas por historial (media de 3, incluye el primer análisis; el recorrido completo pasa de 5 000): 6158
