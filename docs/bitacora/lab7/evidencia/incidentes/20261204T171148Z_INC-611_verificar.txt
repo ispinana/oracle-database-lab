@@ -1,0 +1,9 @@
+== EVIDENCIA alumno=E053 hora=2026-12-04T17:11:48Z origen=t6/INC-611_verificar
+== EVIDENCIA contenedor=923c4c44e1e6 dbid=1518998245 arranque=2026-12-04T16:57:21 scn=5246105
+== INC-611 · verificar · alumno E053 · semilla 53
+
+Session altered.
+
+OK    Incidente INC-611 roto para E053 (semilla 53) el 2026-12-04 17:11 · listado de Ciudad1109 / COM05
+FALLO Clientes estimados en Ciudad1109 / COM05: 3 (reales 55)
+FALLO Existe la extensión (CIUDAD, COMUNIDAD) con estadísticas
