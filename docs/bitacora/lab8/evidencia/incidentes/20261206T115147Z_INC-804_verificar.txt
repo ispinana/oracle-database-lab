@@ -1,0 +1,9 @@
+== EVIDENCIA alumno=E053 hora=2026-12-06T11:51:47Z origen=t8/INC-804_verificar
+== EVIDENCIA contenedor=0ea765007c6a dbid=1518998245 arranque=2026-12-06T11:50:32 scn=3113832
+== INC-804 · verificar · alumno E053 · semilla 53
+OK    Incidente INC-804 roto para E053 (semilla 53) el 2026-12-06 11:51 · informes de hasta 33 min
+    21.8  R   | INFORME FALLIDO tras 1 filas
+ 21.8  R   | ORA-01555: snapshot too old: rollback segment number 17 with name "_SYSSMU17_2099117772$" too small
+FALLO el informe sigue fallando con ORA-01555
+FALLO UNDO_RETENTION = 300 s: los informes duran hasta 33 min (1980 s)
+FALLO el undo de la PDB puede crecer (AUTOEXTENSIBLE): hay '0', se esperaba '1'

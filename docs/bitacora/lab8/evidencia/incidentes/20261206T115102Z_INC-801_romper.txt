@@ -1,0 +1,4 @@
+== EVIDENCIA alumno=E053 hora=2026-12-06T11:51:02Z origen=t8/INC-801_romper
+== EVIDENCIA contenedor=0ea765007c6a dbid=1518998245 arranque=2026-12-06T11:50:32 scn=3112940
+== INC-801 · romper · alumno E053 · semilla 53
+Roto: las transferencias de la cuenta 103 no terminan.
