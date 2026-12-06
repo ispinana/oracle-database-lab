@@ -13,3 +13,4 @@ scripts/t6/salidas/
 
 # Copias locales de parametros Oracle del Lab 4
 docs/bitacora/lab4/evidencia/config/*.ora
+scripts/t8/salidas/
